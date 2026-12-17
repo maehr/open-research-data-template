@@ -1,4 +1,4 @@
-# GitHub Template for FAIR and Open Research Data
+# Open Research Data Template
 
 Create a clear, citable, and reusable research data repository from this structured, ready-made template.
 
